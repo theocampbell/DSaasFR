@@ -11,7 +11,7 @@ body:
     attributes:
       label: Versions
       description: "@dsaasfr/vue, @gouvminint/vue-dsfr, @gouvfr/dsfr, vue, vue-router (`npm ls` les affiche)."
-      placeholder: "@dsaasfr/vue 0.4.0, vue-dsfr 8.21.0, dsfr 1.14.4, vue 3.5.45, vue-router 5.5.0"
+      placeholder: "@dsaasfr/vue 0.4.0, vue-dsfr 9.2.1, dsfr 1.14.4, vue 3.5.45, vue-router 5.5.0"
     validations:
       required: true
   - type: input
