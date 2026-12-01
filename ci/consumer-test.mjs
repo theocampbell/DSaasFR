@@ -48,7 +48,7 @@ try {
   }
   if (process.argv.includes('--minimum')) {
     const range = JSON.parse(readFileSync('package.json', 'utf8')).peerDependencies['@gouvminint/vue-dsfr']
-    const minimum = range.replace(/^[\^~]/, '')
+    const minimum = range.split(' ')[0].replace(/^[\^~]/, '') // "^8.17.2 || ^9.0.0" → 8.17.2
     command = command.replace(/@gouvminint\/vue-dsfr@\S+/, `@gouvminint/vue-dsfr@${minimum}`)
   }
   run(`${command} --no-audit --no-fund`, app)

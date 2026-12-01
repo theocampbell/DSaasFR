@@ -20,7 +20,7 @@ DSaaSFR s’appuie sur les mêmes briques qu’un projet Vue DSFR. Ce sont des d
 |---|---|
 | `vue` | 3.5 ou plus |
 | `vue-router` | 5 |
-| `@gouvminint/vue-dsfr` | 8.17.2 ou plus |
+| `@gouvminint/vue-dsfr` | 8 (8.17.2 ou plus) ou 9 |
 
 vue-router est obligatoire : la barre latérale déduit la page active de la route, et le fil
 d’Ariane se construit à partir des routes.
@@ -28,7 +28,7 @@ d’Ariane se construit à partir des routes.
 ## Installation
 
 ```bash
-npm install @gouvminint/vue-dsfr@^8.21.0 @gouvfr/dsfr@~1.14.4 vue-router @dsaasfr/vue
+npm install @gouvminint/vue-dsfr@^9.0.0 @gouvfr/dsfr@~1.14.4 vue-router @dsaasfr/vue
 ```
 
 ::: tip Pourquoi `@gouvfr/dsfr` ?
@@ -38,9 +38,9 @@ dépendances déclarées). Prenez la version attendue par Vue DSFR, ici `~1.14.4
 version, npm installe la dernière (1.15), dont le script d’installation échoue hors d’un
 projet initialisé par `npm create @gouvfr/dsfr`.
 
-Indiquez aussi la version de Vue DSFR (`^8.21.0`) : sans elle, npm échoue sur un conflit de
+Indiquez aussi la version de Vue DSFR (`^9.0.0`) : sans elle, npm échoue sur un conflit de
 dépendances (`ERESOLVE`) dans un projet où Vue DSFR n’est pas encore installé. Si votre
-application utilise déjà Vue DSFR 8.17.2 ou plus, `npm install @dsaasfr/vue` suffit.
+application utilise déjà Vue DSFR 8.17.2 ou plus, ou Vue DSFR 9, `npm install @dsaasfr/vue` suffit.
 :::
 
 ## Déclarer les plugins et les styles
