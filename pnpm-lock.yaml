@@ -18,8 +18,8 @@ importers:
         specifier: ~1.14.4
         version: 1.14.4
       '@gouvminint/vue-dsfr':
-        specifier: ^8.21.0
-        version: 8.21.0(@iconify/vue@5.0.5(vue@3.5.44(typescript@5.9.3)))(vue-router@5.4.0(@vue/compiler-sfc@3.5.44)(esbuild@0.28.2)(rolldown@1.2.16)(rollup@4.67.5)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(vue@3.5.44(typescript@5.9.3)))(vue@3.5.44(typescript@5.9.3))
+        specifier: ^9.2.1
+        version: 9.2.1(@iconify/vue@5.0.5(vue@3.5.44(typescript@5.9.3)))(vue-router@5.4.0(@vue/compiler-sfc@3.5.44)(esbuild@0.28.2)(rolldown@1.2.16)(rollup@4.67.5)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(vue@3.5.44(typescript@5.9.3)))(vue@3.5.44(typescript@5.9.3))
       '@iconify/vue':
         specifier: ^5.0.5
         version: 5.0.5(vue@3.5.44(typescript@5.9.3))
@@ -787,9 +787,9 @@ packages:
     resolution: {integrity: sha512-Ca17apmTyAF2tMFwMcLwQN7fTlbfMFeyYSLUIUmjoSg1XVF4vDDkbvvKBpWJWaoTLDSFZBbvvHzcDyxw9wSkLA==}
     engines: {node: ^20.19.0 || ^22.12.0 || >=24.0.0}
 
-  '@gouvminint/vue-dsfr@8.21.0':
-    resolution: {integrity: sha512-EbcVp75OSwaePZyGntcjn150wX7lkFfDPT3N3MQPYmdD8IkowHjcQCJvHSPTHaXZdKUooEaG4qop8fnbKdowuw==}
-    engines: {node: ^24.15.0 || >=26.0.0, pnpm: '>=10.0.0'}
+  '@gouvminint/vue-dsfr@9.2.1':
+    resolution: {integrity: sha512-h6oieV8KZ9AV1TNZ4vCfyzHdiJZeURfkCu3xPoRKnjilKs2XDe8EXnen45J2Yq/fAHfP6xnxsFXIufOsRh/dWg==}
+    engines: {node: ^24.22.1 || >=26.13.0, pnpm: '>=10.0.0'}
     hasBin: true
     peerDependencies:
       '@iconify/vue': ^5.0.0
@@ -5370,7 +5370,7 @@ snapshots:
 
   '@gouvfr/dsfr@1.14.4': {}
 
-  '@gouvminint/vue-dsfr@8.21.0(@iconify/vue@5.0.5(vue@3.5.44(typescript@5.9.3)))(vue-router@5.4.0(@vue/compiler-sfc@3.5.44)(esbuild@0.28.2)(rolldown@1.2.16)(rollup@4.67.5)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(vue@3.5.44(typescript@5.9.3)))(vue@3.5.44(typescript@5.9.3))':
+  '@gouvminint/vue-dsfr@9.2.1(@iconify/vue@5.0.5(vue@3.5.44(typescript@5.9.3)))(vue-router@5.4.0(@vue/compiler-sfc@3.5.44)(esbuild@0.28.2)(rolldown@1.2.16)(rollup@4.67.5)(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(vue@3.5.44(typescript@5.9.3)))(vue@3.5.44(typescript@5.9.3))':
     dependencies:
       '@gouvfr/dsfr': 1.14.4
       '@iconify/vue': 5.0.5(vue@3.5.44(typescript@5.9.3))
